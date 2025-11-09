@@ -1,0 +1,67 @@
+{
+  "sentences": [
+    {
+      "tokens": ["In", "modern", "cities"]
+    },
+    {
+      "tokens": ["traffic", "congestion", "has", "become", "a", "critical", "issue", "leading", "to", "wasted", "time"]
+    },
+    {
+      "tokens": ["increased", "air", "pollution"]
+    },
+    {
+      "tokens": ["and", "higher", "stress", "levels", "among", "commuters"]
+    },
+    {
+      "tokens": ["Authorities", "are", "experimenting", "with", "technologies", "like", "AI", "-", "powered", "traffic", "signals"]
+    },
+    {
+      "tokens": ["connected", "vehicle", "systems"]
+    },
+    {
+      "tokens": ["and", "predictive", "analytics", "to", "manage", "the", "flow", "of", "vehicles", "more", "efficiently"]
+    },
+    {
+      "tokens": ["Imagine", "you", "are", "designing", "a", "smart", "traffic", "management", "system", "for", "a", "large", "metropolitan", "city"]
+    },
+    {
+      "tokens": ["Your", "system", "should", "integrate", "live", "data", "from", "cameras"]
+    },
+    {
+      "tokens": ["sensors"]
+    },
+    {
+      "tokens": ["and", "GPS", "devices", "to", "predict", "congestion", "patterns", "and", "dynamically", "adjust", "signal", "timings"]
+    },
+    {
+      "tokens": ["Explain", "how", "artificial", "intelligence"]
+    },
+    {
+      "tokens": ["machine", "learning"]
+    },
+    {
+      "tokens": ["and", "data", "analytics", "can", "be", "combined", "to", "achieve", "smoother", "traffic", "flow"]
+    },
+    {
+      "tokens": ["reduce", "idle", "time"]
+    },
+    {
+      "tokens": ["and", "lower", "emissions"]
+    },
+    {
+      "tokens": ["Also"]
+    },
+    {
+      "tokens": ["discuss", "the", "challenges", "of", "implementing", "such", "a", "system"]
+    },
+    {
+      "tokens": ["including", "data", "privacy"]
+    },
+    {
+      "tokens": ["scalability"]
+    },
+    {
+      "tokens": ["and", "interoperability", "with", "existing", "infrastructure"]
+    }
+  ]
+}
